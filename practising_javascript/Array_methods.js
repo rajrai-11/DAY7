@@ -1,8 +1,8 @@
 //sorting
 
-arr=[4,64,49,81];
+// arr=[4,64,49,81];
 
-arr.sort((x,y)=>Math.sqrt(y)-Math.sqrt(x));
+// arr.sort((x,y)=>Math.sqrt(y)-Math.sqrt(x));
 
 // console.log(arr);
 
@@ -18,4 +18,12 @@ function com(x,y){
 }
 const a=student.sort((x,y)=>com(y,x)-com(x,y))
 
-console.log(a);
+// console.log(a);
+
+//find method
+
+const arr=[34,56,43,6,89];
+
+let k=arr.find((x)=>x>50,arr);
+console.log(k)
+
