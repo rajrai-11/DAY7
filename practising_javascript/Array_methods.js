@@ -25,5 +25,19 @@ const a=student.sort((x,y)=>com(y,x)-com(x,y))
 const arr=[34,56,43,6,89];
 
 let k=arr.find((x)=>x>50,arr);
-console.log(k)
+// console.log(k)
+
+
+const sizes=[23,21,12,3,45]
+const contextObj={
+    size:20,
+    check:function(size){
+        return size>40
+    }
+}
+
+let c= sizes.find(contextObj.check,contextObj)
+console.log(c)
+
+
 
